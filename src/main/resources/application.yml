@@ -13,7 +13,3 @@ server:
   servlet:
     session:
       persistent: false
-
-logging:
-  level:
-    org.springframework.security: debug
