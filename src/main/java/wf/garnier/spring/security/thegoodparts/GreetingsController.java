@@ -19,11 +19,10 @@ class GreetingsController {
 		return "private";
 	}
 
-	private static String getName(Authentication authentication) {
-		if (authentication.getPrincipal() instanceof OidcUser oidcUser) {
-			return oidcUser.getEmail();
-		}
-		return authentication.getName();
-	}
+    private static String getName(Authentication authentication) {
+        return authentication.getPrincipal() instanceof OidcUser oidcUser
+                ? oidcUser.getEmail()
+                : authentication.getName();
+    }
 
 }

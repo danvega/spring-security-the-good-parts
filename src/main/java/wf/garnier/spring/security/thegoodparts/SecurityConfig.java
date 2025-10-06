@@ -11,6 +11,14 @@ import org.springframework.security.web.SecurityFilterChain;
 
 import static org.springframework.security.config.Customizer.withDefaults;
 
+/*
+ * extends WebSecurityConfigurerAdaptor
+ * @Bean SecurityFilterChain
+ * .authorizeHttpRequests().requestMatchers('/public').permitAll() :: In the past
+ * lambda declaration
+ * secure by default
+ * How am I going to login?
+ */
 @Configuration
 @EnableWebSecurity
 class SecurityConfig {
