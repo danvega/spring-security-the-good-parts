@@ -6,10 +6,14 @@ spring:
       client:
         registration:
           google:
-            client-id: <PLACEHOLDER>
-            client-secret: <PLACEHOLDER>
+            client-id: ${GOOGLE_CLIENT_ID}
+            client-secret: ${GOOGLE_CLIENT_SECRET}
 server:
   address: 127.0.0.1 # faster shutdown on multi-interface setups
   servlet:
     session:
       persistent: false
+
+logging:
+  level:
+    org.springframework.security: debug
