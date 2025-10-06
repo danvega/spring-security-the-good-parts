@@ -8,6 +8,7 @@ import org.springframework.security.core.userdetails.User;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.provisioning.InMemoryUserDetailsManager;
 import org.springframework.security.web.SecurityFilterChain;
+import org.springframework.security.web.access.intercept.AuthorizationFilter;
 
 import static org.springframework.security.config.Customizer.withDefaults;
 
@@ -30,6 +31,7 @@ class SecurityConfig {
 				.formLogin(l -> l.defaultSuccessUrl("/private"))
 				.logout(l -> l.logoutSuccessUrl("/"))
 				.oauth2Login(withDefaults())
+                .addFilterBefore(new ForbiddenFilter(), AuthorizationFilter.class)
 				.build();
 	}
 

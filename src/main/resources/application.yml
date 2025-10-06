@@ -16,4 +16,5 @@ server:
 
 logging:
   level:
-    org.springframework.security: debug
+    # You are now a spring security expert
+    org.springframework.security: TRACE
