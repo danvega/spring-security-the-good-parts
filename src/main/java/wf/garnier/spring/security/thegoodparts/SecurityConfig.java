@@ -3,6 +3,7 @@ package wf.garnier.spring.security.thegoodparts;
 import org.springframework.context.ApplicationListener;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.core.annotation.Order;
 import org.springframework.security.authentication.event.AuthenticationSuccessEvent;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
@@ -39,6 +40,13 @@ class SecurityConfig {
 				.authenticationProvider(new DanielAuthenticationProvider())
 				.build();
 	}
+
+    // order is important
+    @Bean
+    @Order(0)
+    SecurityFilterChain apiSecurityFilterChain(HttpSecurity http) throws Exception {
+        return http.build();
+    }
 
 	@Bean
 	UserDetailsService userDetailsService(){

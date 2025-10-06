@@ -17,9 +17,41 @@ canvasWidth: 1024
 <br>
 <br>
 
-Daniel Garnier-Moiroux
+Dan Vega
 
-betterCode() Spring, 2025-05-03
+Datev Coding Festival, 10/7/25
+
+
+---
+layout: image-right
+image: /fose_cover.png
+hideInToc: true
+class: smaller
+backgroundSize: 60%
+---
+
+# About Me
+
+<div style="font-size: 0.85em; line-height: 0.9;">
+
+👨‍👩‍👧‍👦 Husband & Father
+
+🏠 Cleveland
+
+☕ Java Champion
+
+👨‍💻 Software Development 23 Years
+
+🌱 Spring Developer Advocate
+
+📖 Author
+
+</div>
+
+<div style="display: flex; gap: 20px; margin-top: 20px;">
+  <img src="/java-champions-logo.png" style="height: 50px;" alt="Java Champions" />
+  <img src="/spring-logo.png" style="height: 50px;" alt="Spring" />
+</div>
 
 
 ---
